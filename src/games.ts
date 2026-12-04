@@ -75,7 +75,7 @@ export const defaultGames = GameDefinitionsSchema.parse([
     nameLocalized: { ja: "SOUND VOLTEX EXCEED GEAR" },
     urlScheme: "konaste.sdvx",
     loginUrl:
-      "http://eagate.573.jp/game/konasteapp/API/login/login.html?game_id=sdvx",
+      "https://p.eagate.573.jp/game/konasteapp/API/login/login.html?game_id=sdvx",
     registryKey: "Software\\KONAMI\\SOUND VOLTEX EXCEED GEAR",
     common: { env: {}, registry: [] },
     profiles: {
